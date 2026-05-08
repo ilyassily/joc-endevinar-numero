@@ -13,7 +13,7 @@ public class random {
 
         } while (num !=resposta || oportunitats <3);
         if (num == resposta) {
-            System.out.println("hes encertat");
+            System.out.println("Molt bé!! hes encertat");
         }else{
             System.out.println("has perdnt");
         }
